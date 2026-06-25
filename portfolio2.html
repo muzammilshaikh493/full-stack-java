@@ -1,0 +1,400 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:white;
+    line-height:1.8;
+}
+
+
+header{
+    background:#08142c;
+    color:white;
+    padding:15px 50px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#ff4d94;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul {
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:rgb(83, 212, 254);
+    text-decoration:dotted;
+
+}
+nav ul li a:hover{
+    color: yellow;
+    transform: scale(1.1);
+}
+nav ul li:hover{
+    color: yellow;
+    transform: scale(1.2);
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url(asdf.jpg);
+    background-size:cover;
+    background-position:center;
+    color:white;
+    display:flex;
+    align-items:center;
+    padding-left:10%;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero span{
+    color:#f7da66;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#20e7e4;
+    color:white;
+    text-decoration:dotted;
+    border-radius:5px;
+}
+
+.btn:hover{
+    color: #ff4d94;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+hr{
+    color: rgb(126, 216, 241);
+    height: 4px;
+    margin: 15px 0;
+    border-color: #000000;
+}
+.about{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.profile{
+    width:200px;
+    height:200px;
+    background:#fdffff;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:80px;     
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:35px;
+    justify-content:space-between;
+}
+
+
+.skill1:hover{
+    color:rgb(244, 53, 215);
+    transform: scale(1.2);
+}
+
+.skill2:hover{
+    color:rgb(255, 234, 43);
+    transform: scale(1.2);
+}
+
+.skill3:hover{
+    color:rgb(240, 91, 91);
+    transform: scale(1.2);
+}
+
+.skill4:hover{
+    color:rgb(184, 44, 231);
+    transform: scale(1.2);
+}
+
+.skills{
+    padding:20px;
+    text-align:center;
+    border-radius:5px;
+    border: 2px navy;
+    box-shadow:0 0 10px rgba(50, 50, 50, 0);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.card{
+    background:rgb(2, 84, 77);
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    background-color:rgb(2, 84, 77) ;
+  
+
+}
+.card1 img{
+    height: 160px;
+    width: 160px;
+    background: rgb(2, 84, 77);
+    border-radius: 10px;
+    box-shadow:0 0 10px rgb(0, 0, 0) ;
+    padding: 10px;
+    
+}
+.card1 img:hover{
+    color: #e9f08c;
+    transform: scale(1.2);
+}
+.card2 img:hover{
+    color: #e9f08c;
+    transform: scale(1.2);
+}
+.card3 img:hover{
+    color: #e9f08c;
+    transform: scale(1.2);
+}
+
+
+.card2 img{
+    height: 160px;
+    width: 160px;
+    background: rgb(2, 84, 77);
+    border-radius: 10px;
+     box-shadow:0 0 10px rgb(15, 15, 15) ;
+      padding: 10px;
+}
+
+
+.card3 img{
+    height: 160px;
+    width: 160px;
+    background: rgb(2, 84, 77);
+    border-radius: 10px;
+     box-shadow:0 0 10px gray ;
+      padding: 10px;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+}
+
+.contact input:focus{
+    background-color: #66f1de;
+}
+
+.contact button{
+    background:#20e7e4;
+    color:white;
+    border:none;
+    padding:12px 25px;
+}
+.contact button:hover{
+    color:#ff4d94 ;
+}
+
+
+footer{
+    background:#08142c;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.skill1 img{
+    height: 175px;
+    width: 175px;
+    background: rgb(2, 84, 77);
+    border-radius: 10px;
+     box-shadow:0 0 10px rgb(12, 12, 12) ;
+      padding: 10px;
+}
+.skill2 img{
+    height: 175px;
+    width: 175px;
+     background: rgb(2, 84, 77);
+    border-radius: 10px;
+     box-shadow:0 0 10px rgb(9, 9, 9) ;
+      padding: 10px;
+}
+.skill3 img{
+    height: 175px;
+    width: 175px;
+     background: rgb(2, 84, 77);
+    border-radius: 10px;
+     box-shadow:0 0 10px rgb(0, 0, 0) ;
+      padding: 10px;
+}
+.skill4 img{
+    height: 175px;
+    width: 175px;
+     background: rgb(2, 84, 77);
+    border-radius: 10px;
+     box-shadow:0 0 10px rgb(0, 0, 0) ;
+      padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">MY PORTFOLIO</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about11">About</a></li>
+<li><a href="#skills11">Skills</a></li>
+<li><a href="#project12">Projects</a></li>
+<li><a href="#contact11">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>HI, I'M <br><span>MOHAMMAD MUZAMMIL</span></h1>
+<h2>BEGINNER DEVELOPER</h2>
+<p>I Create beautiful,responsive and user-freindly 
+            websites using HTML,CSS,Bootstrap</p>
+<a href="#" class="btn">Hire Me</a>
+<a href="#" class="btn">download CV</a>
+</div>
+</section>
+<section>
+<h2 class="title"id="about11">ABOUT ME</h2>
+
+<div class="about">
+<div class="profile">👨🏻‍💼</div>
+
+<div>
+    <hr>
+<h3>Mohammad Muzammil</h3>
+<p>
+I am a student passionate about web development and designing
+modern websites using HTML and CSS.
+</p>
+<hr>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title" id="skills11">MY SKILLS</h2>
+
+<div class="skills">
+<div class="skill1">HTML - 90%
+    <img src="htmllll.png" alt="">
+</div>
+<div class="skill2">CSS - 85%
+    <img src="cssss.png" alt="">
+</div>
+<div class="skill3">Bootstrap - 70%
+    <img src="bootstrapp.jpg" alt="">
+</div>
+<div class="skill4">Responsive Design - 85%
+    <img src="resppop.png" alt="">
+</div>
+</div>
+</section>
+<hr>
+
+<section>
+<h2 class="title" id="project12">MY PROJECTS</h2>
+
+<div class="projects">
+<div class="card1">
+    <img src="images prtf.png" alt="">
+<h3>Portfolio Website</h3>
+<p>Personal portfolio using HTML & CSS.</p>
+</div>
+
+<div class="card2">
+    <img src="images (2) clgg.jpg" alt="">
+<h3>College Website</h3>
+<p>Responsive educational website.</p>
+</div>
+
+<div class="card3">
+    <img src="images (2) fooddddd.jpg" alt="">
+<h3>Pizza Order Website</h3>
+<p>Food ordering webpage design.</p>
+</div>
+
+<div class="card3">
+    <img src="images logooooooooooooo.png" alt="">
+<h3>Windmill Webpage</h3>
+<p>Windmill Company Info.</p>
+</div>
+</div>
+</section>
+<hr>
+
+<section>
+<h2 class="title"id="contact11">CONTACT ME</h2>
+<hr>
+
+<div class="contact">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="your Gmail">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button>Send Message</button>
+</div>
+</section>
+
+<footer>
+© 2026 Mohammad Muzammil | All Rights Reserved
+</footer>
+
+</body>
+</html>

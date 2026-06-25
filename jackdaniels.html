@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jack Daniel's | Tennessee Whiskey</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#090909;
+color:#fff;
+overflow-x:hidden;
+}
+
+h1,h2,h3{
+font-family:Cinzel,serif;
+}
+
+a{
+text-decoration:none;
+color:white;
+}
+
+img{
+width:100%;
+display:block;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(12px);
+z-index:999;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#D4AF37;
+letter-spacing:2px;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+transition:.3s;
+}
+
+nav a:hover{
+color:#D4AF37;
+}
+
+.menu{
+display:none;
+font-size:30px;
+cursor:pointer;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url("images/hero.jpg") center/cover;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero h1{
+font-size:68px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#D4AF37;
+color:#111;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+transform:translateY(-3px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:45px;
+margin-bottom:50px;
+color:#D4AF37;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+border-radius:20px;
+}
+
+.about p{
+line-height:1.9;
+color:#ccc;
+font-size:17px;
+}
+
+.timeline{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.time-card{
+background:#141414;
+padding:30px;
+border-left:4px solid #D4AF37;
+border-radius:15px;
+transition:.3s;
+}
+
+.time-card:hover{
+transform:translateY(-8px);
+}
+
+.time-card h3{
+margin-bottom:15px;
+color:#D4AF37;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:#141414;
+border-radius:20px;
+overflow:hidden;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(212,175,55,.35);
+}
+
+.card img{
+height:350px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+margin-bottom:15px;
+color:#D4AF37;
+}
+
+.card-content p{
+line-height:1.8;
+color:#ddd;
+}
+
+.search-box{
+width:100%;
+max-width:500px;
+margin:auto;
+margin-bottom:45px;
+}
+
+.search-box input{
+width:100%;
+padding:16px;
+border:none;
+border-radius:50px;
+font-size:16px;
+outline:none;
+}
+
+footer{
+background:#050505;
+padding:50px;
+text-align:center;
+color:#999;
+margin-top:80px;
+}
+
+@media(max-width:900px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+nav{
+display:none;
+}
+
+.menu{
+display:block;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">JACK DANIEL'S</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#history">History</a>
+
+<a href="#products">Products</a>
+
+<a href="#bourbon">Bourbon</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="menu">☰</div>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Every Drop Tells A Story</h1>
+
+<p>
+
+Explore the legendary world of Jack Daniel's Tennessee Whiskey—from the earliest bottles crafted in Lynchburg to today's award-winning expressions, limited releases, Tennessee whiskey, rye whiskey, American Single Malt, ready-to-drink products, and the brand's influence on American whiskey.
+
+</p>
+
+<a href="#products" class="btn">Explore Collection</a>
+
+</div>
+
+</section>
+
+<section id="history">
+
+<h2 class="title">The Beginning</h2>
+
+<div class="about">
+
+<img src="founder jack.jpg" alt="Jack Daniel">
+
+<div>
+
+<p>
+
+Jack Daniel founded his distillery in Lynchburg, Tennessee during the nineteenth century. Using iron-free cave spring water and the signature Lincoln County Process, the whiskey became known worldwide for its exceptionally smooth character. Every bottle is mellowed drop by drop through sugar maple charcoal before entering handcrafted barrels.
+
+</p>
+
+<br>
+
+<p>
+
+Today, Jack Daniel's has expanded far beyond Old No.7 with premium Tennessee whiskey, rye whiskey, bonded expressions, age-stated releases, American Single Malt, flavored whiskey liqueurs, and ready-to-drink beverages enjoyed in more than 170 countries.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Timeline</h2>
+
+<div class="timeline">
+
+<div class="time-card">
+<h3>1866</h3>
+<p>Jack Daniel establishes his registered distillery in Lynchburg, Tennessee.</p>
+</div>
+
+<div class="time-card">
+<h3>1904</h3>
+<p>Old No.7 earns international recognition after winning a gold medal at the St. Louis World's Fair.</p>
+</div>
+
+<div class="time-card">
+<h3>Today</h3>
+<p>The portfolio includes Tennessee Whiskey, Rye, Bonded, Triple Mash, Single Barrel, American Single Malt and more.</p>
+</div>
+
+</div>
+
+</section>
+<section id="products">
+
+<h2 class="title">Jack Daniel's Collection</h2>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Search a whiskey...">
+</div>
+
+<div class="products" id="productGrid">
+
+<div class="card">
+<img src="old no7 jck.jpg" alt="Old No.7">
+<div class="card-content">
+<h3>Old No. 7</h3>
+<p>The flagship Tennessee Whiskey. Charcoal mellowed with notes of vanilla, toasted oak, caramel and a smooth finish.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="gentlemen jack.jpg" alt="">
+<div class="card-content">
+<h3>Gentleman Jack</h3>
+<p>Double charcoal mellowed before and after aging for an exceptionally smooth and refined taste.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="single barrel jck.jpg" alt="">
+<div class="card-content">
+<h3>Single Barrel Select</h3>
+<p>Every barrel is individually selected, creating unique flavors with rich caramel and toasted oak.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="barrelproof jck.jpg" alt="">
+<div class="card-content">
+<h3>Single Barrel Barrel Proof</h3>
+<p>Uncut and bottled straight from the barrel with bold oak, spice and caramel intensity.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="rye jck.jpg" alt="">
+<div class="card-content">
+<h3>Tennessee Rye</h3>
+<p>70% rye grain delivering pepper spice balanced with sweet fruit and smooth charcoal mellowing.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="honey.jpg" alt="">
+<div class="card-content">
+<h3>Tennessee Honey</h3>
+<p>A blend of Jack Daniel's Tennessee Whiskey and natural honey liqueur with a silky finish.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="fire jck.jpg" alt="">
+<div class="card-content">
+<h3>Tennessee Fire</h3>
+<p>Classic Jack Daniel's combined with warm cinnamon spice for a fiery finish.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="apple jck.jpg" alt="">
+<div class="card-content">
+<h3>Tennessee Apple</h3>
+<p>Fresh green apple liqueur blended with Jack Daniel's Tennessee Whiskey.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="bonded jck.jpg" alt="">
+<div class="card-content">
+<h3>Bonded</h3>
+<p>Bottled-in-Bond expression aged in selected barrels and bottled at 100 proof.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="tripple jack.jpg" alt="">
+<div class="card-content">
+<h3>Triple Mash</h3>
+<p>A blend of Tennessee Whiskey, Rye Whiskey and American Malt Whiskey with layered complexity.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="sinatra jck.jpg" alt="">
+<div class="card-content">
+<h3>Sinatra Select</h3>
+<p>Crafted to honor Frank Sinatra using specially grooved barrels for deeper oak influence.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="coyhill jck.jpg" alt="">
+<div class="card-content">
+<h3>Coy Hill</h3>
+<p>A limited barrel-proof release from the highest warehouse floors delivering remarkable richness.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="10 years jck.jpg" alt="">
+<div class="card-content">
+<h3>10 Year Old</h3>
+<p>One of the oldest age-stated releases in modern Jack Daniel's history with elegant oak and dark fruit.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="12 years jck.jpg" alt="">
+<div class="card-content">
+<h3>12 Year Old</h3>
+<p>Extended aging develops richer caramel, tobacco, dried fruit and baking spice notes.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="14 years jack.jpg" alt="">
+<div class="card-content">
+<h3>14 Year Old</h3>
+<p>An exceptionally mature Tennessee Whiskey with remarkable depth and long oak finish.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="singlemait jack.jpg" alt="">
+<div class="card-content">
+<h3>American Single Malt</h3>
+<p>Made entirely from malted barley and matured in charred oak barrels, offering chocolate and roasted coffee notes.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="bourbon">
+
+<h2 class="title">What About Bourbon?</h2>
+
+<div class="about">
+
+<div>
+
+<h3 style="color:#D4AF37;margin-bottom:20px;">
+Jack Daniel's & Bourbon
+</h3>
+
+<p>
+
+Many people ask whether Jack Daniel's is a bourbon. By U.S. legal standards, it meets the technical requirements to qualify as bourbon because it is made primarily from corn and aged in new charred oak barrels.
+
+</p>
+
+<br>
+
+<p>
+
+However, Jack Daniel's is intentionally marketed as <strong>Tennessee Whiskey</strong> because every drop undergoes the Lincoln County Process, where the spirit is filtered through sugar maple charcoal before aging. This extra step gives it its signature smooth character and distinguishes it from traditional bourbon.
+
+</p>
+
+<br>
+
+<p>
+
+For whiskey enthusiasts, Jack Daniel's sits in a unique category: a Tennessee Whiskey that shares bourbon's production standards while maintaining its own identity through charcoal mellowing and Tennessee heritage.
+
+</p>
+
+</div>
+
+<img src="borbon jck.jpg" alt="Bourbon">
+
+</div>
+
+</section>
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact">
+
+<h2 class="title">Visit The Distillery</h2>
+
+<div class="about">
+
+<div>
+
+<h3 style="color:#D4AF37;margin-bottom:20px;">Jack Daniel Distillery</h3>
+
+<p>
+📍 Lynchburg, Tennessee, USA
+</p>
+
+<br>
+
+<p>
+Founded in 1866, the Jack Daniel Distillery is one of the world's most iconic whiskey destinations. Visitors can explore the barrel houses, the famous Cave Spring Hollow, charcoal mellowing process, and historic buildings where every bottle begins its journey.
+</p>
+
+<br>
+
+<p>
+Experience guided tours, whiskey tastings (where permitted), limited-edition releases, and the history behind one of the world's most recognized whiskey brands.
+</p>
+
+<br>
+
+<a href="#" class="btn">Plan Your Visit</a>
+
+</div>
+
+<img src="distillery jck.jpg" alt="Jack Daniel Distillery">
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2 style="color:#D4AF37;margin-bottom:20px;">
+JACK DANIEL'S
+</h2>
+
+<p style="max-width:700px;margin:auto;line-height:1.8;">
+This website is an educational fan project showcasing the history and product collection of Jack Daniel's Tennessee Whiskey.
+</p>
+
+<br>
+
+<p>
+© 2026 Jack Daniel's Showcase | Designed with HTML, CSS & JavaScript
+</p>
+
+</footer>
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="topBtn">↑</button>
+
+<style>
+
+#topBtn{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#D4AF37;
+
+color:black;
+
+font-size:24px;
+
+cursor:pointer;
+
+display:none;
+
+font-weight:bold;
+
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+
+transition:.3s;
+
+}
+
+#topBtn:hover{
+
+transform:scale(1.1);
+
+}
+
+.show{
+
+display:block!important;
+
+}
+
+.fade{
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:.8s;
+
+}
+
+.fade.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+</style>
+
+<script>
+
+/* ================= SEARCH ================= */
+
+const search=document.getElementById("search");
+
+const cards=document.querySelectorAll(".card");
+
+search.addEventListener("keyup",()=>{
+
+let value=search.value.toLowerCase();
+
+cards.forEach(card=>{
+
+let text=card.innerText.toLowerCase();
+
+card.style.display=text.includes(value)?"block":"none";
+
+});
+
+});
+
+/* ================= SCROLL ANIMATION ================= */
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("active");
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section,.card,.time-card").forEach(el=>{
+
+el.classList.add("fade");
+
+observer.observe(el);
+
+});
+
+/* ================= BACK TO TOP ================= */
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>500){
+
+topBtn.classList.add("show");
+
+}else{
+
+topBtn.classList.remove("show");
+
+}
+
+};
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+/* ================= MOBILE MENU ================= */
+
+const menu=document.querySelector(".menu");
+
+const nav=document.querySelector("nav");
+
+menu.onclick=function(){
+
+if(nav.style.display==="flex"){
+
+nav.style.display="none";
+
+}else{
+
+nav.style.display="flex";
+
+nav.style.flexDirection="column";
+
+nav.style.position="absolute";
+
+nav.style.top="75px";
+
+nav.style.right="20px";
+
+nav.style.background="#111";
+
+nav.style.padding="20px";
+
+nav.style.borderRadius="10px";
+
+nav.style.gap="15px";
+
+}
+
+};
+
+</script>
+
+</body>
+
+</html>
