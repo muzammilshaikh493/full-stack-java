@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mohammad Muzammil | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.navbar-brand{
+    font-size:28px;
+    color:#0d6efd !important;
+}
+
+.nav-link{
+    font-weight:500;
+    margin-left:12px;
+}
+
+.nav-link:hover{
+    color:#0d6efd !important;
+}
+
+
+.hero{
+    padding:90px 0;
+    background:white;
+}
+
+.hero h1{
+    font-weight:700;
+}
+
+.hero h3{
+    color:#0d6efd;
+}
+
+.hero p{
+    color:#555;
+}
+
+.profile-img{
+    width:320px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+
+#about{
+    background:#f8f9fa;
+}
+
+#about img{
+    border-radius:15px;
+}
+
+#about h3{
+    margin-bottom:15px;
+}
+
+#about p{
+    color:#555;
+}
+
+
+section h2{
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+section p{
+    color:#666;
+}
+
+
+.icon{
+    display:inline-block;
+    width:42px;
+    height:42px;
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    line-height:42px;
+    border-radius:50%;
+    margin-right:10px;
+    transition:.3s;
+}
+
+.icon:hover{
+    background:#084298;
+    color:white;
+}
+
+
+.progress{
+    height:12px;
+    border-radius:20px;
+}
+
+.progress-bar{
+    font-size:11px;
+}
+
+
+.card{
+    border:none;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.card-img-top{
+    height:220px;
+    object-fit:cover;
+}
+
+
+.btn{
+    border-radius:30px;
+}
+
+.btn-primary:hover{
+    transform:scale(1.05);
+}
+
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#0d6efd;
+}
+
+
+footer{
+    margin-top:40px;
+}
+
+footer p{
+    margin:0;
+    color:#ddd;
+}
+
+@media(max-width:992px){
+
+.hero{
+    text-align:center;
+}
+
+.profile-img{
+    margin-top:30px;
+    width:250px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero h3{
+    font-size:24px;
+}
+
+section{
+    padding:60px 0;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+MM
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="navbar">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#education">Education</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero py-5">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h5 class="text-primary">
+Hello, I'm
+</h5>
+
+<h1 class="display-4 fw-bold">
+
+Mohammad Muzammil
+
+</h1>
+
+<h3 class="text-secondary">
+
+Begginer Front-End Developer
+
+</h3>
+
+<p class="mt-3">
+
+I am a Diploma Computer Engineering student passionate about creating responsive and user-friendly websites using HTML, CSS and Bootstrap. I enjoy learning new technologies and building clean web interfaces.
+
+</p>
+
+<a href="#contact"
+class="btn btn-primary mt-3">
+
+Contact Me
+
+</a>
+
+<a href="resume.pdf"
+class="btn btn-outline-dark mt-3 ms-2">
+
+Download CV
+
+</a>
+
+<div class="mt-4">
+
+<a href="#" class="icon">
+<i class="bi bi-github"></i>
+</a>
+
+<a href="#" class="icon">
+<i class="bi bi-linkedin"></i>
+</a>
+
+<a href="#" class="icon">
+<i class="bi bi-instagram"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6 text-center mt-4">
+
+<img src="WhatsApp Image 2026-06-29 at 4.50.19 PM.jpeg"
+class="img-fluid profile-img"
+alt="Profile Image">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2>About Me</h2>
+
+<p class="text-muted">
+
+Get to know me better.
+
+</p>
+
+</div>
+
+<div class="row align-items-center">
+
+<div class="col-md-4 text-center">
+
+<img src="profile png.png"
+class="img-fluid rounded shadow"
+width="250">
+
+</div>
+
+<div class="col-md-8">
+
+<h3>
+
+Mohammad Muzammil
+
+</h3>
+
+<p>
+
+I am currently pursuing a Diploma in Computer Engineering. My interest lies in Front-End Development where I build responsive websites using HTML, CSS and Bootstrap.
+
+</p>
+
+<p>
+
+I enjoy solving problems, improving my coding skills and creating simple yet attractive websites.
+
+</p>
+
+<div class="row mt-4">
+
+<div class="col-md-6">
+
+<p><strong>Name:</strong> Mohammad Muzammil</p>
+
+<p><strong>Age:</strong> 19</p>
+
+</div>
+
+<div class="col-md-6">
+
+<p><strong>City:</strong> Akola</p>
+
+<p><strong>Email:</strong> mohammadmuzammil5111@gmail.com</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2>My Skills</h2>
+<p class="text-muted">Technologies I use to build websites.</p>
+</div>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h6>HTML</h6>
+<div class="progress mb-3">
+<div class="progress-bar bg-primary" style="width:90%">90%</div>
+</div>
+
+<h6>CSS</h6>
+<div class="progress mb-3">
+<div class="progress-bar bg-success" style="width:85%">85%</div>
+</div>
+
+<h6>Bootstrap</h6>
+<div class="progress mb-3">
+<div class="progress-bar bg-warning" style="width:75%">75%</div>
+</div>
+
+<h6>Responsive Design</h6>
+<div class="progress mb-3">
+<div class="progress-bar bg-info" style="width:80%">80%</div>
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="row g-3">
+
+<div class="col-6">
+<div class="card text-center p-3 h-100">
+<i class="bi bi-filetype-html fs-1 text-danger"></i>
+<h5 class="mt-3">HTML5</h5>
+</div>
+</div>
+
+<div class="col-6">
+<div class="card text-center p-3 h-100">
+<i class="bi bi-filetype-css fs-1 text-primary"></i>
+<h5 class="mt-3">CSS3</h5>
+</div>
+</div>
+
+<div class="col-6">
+<div class="card text-center p-3 h-100">
+<i class="bi bi-bootstrap-fill fs-1 text-purple"></i>
+<h5 class="mt-3">Bootstrap</h5>
+</div>
+</div>
+
+<div class="col-6">
+<div class="card text-center p-3 h-100">
+<i class="bi bi-phone fs-1 text-success"></i>
+<h5 class="mt-3">Responsive</h5>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2>My Projects</h2>
+
+<p class="text-muted">
+Some projects I have created.
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow-sm">
+
+<img src="images prtf.png" class="card-img-top">
+
+<div class="card-body">
+
+<h5>Portfolio Website</h5>
+
+<p>
+Personal portfolio using HTML, CSS and Bootstrap.
+</p>
+
+<a href="#" class="btn btn-primary btn-sm">
+View Project
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow-sm">
+
+<img src="images (2) clgg.jpg" class="card-img-top">
+
+<div class="card-body">
+
+<h5>College Website</h5>
+
+<p>
+Responsive college website design.
+</p>
+
+<a href="#" class="btn btn-primary btn-sm">
+View Project
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow-sm">
+
+<img src="images (2) fooddddd.jpg" class="card-img-top">
+
+<div class="card-body">
+
+<h5>Pizza Website</h5>
+
+<p>
+Simple food ordering landing page.
+</p>
+
+<a href="#" class="btn btn-primary btn-sm">
+View Project
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="education" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2>Education</h2>
+
+</div>
+
+<div class="card shadow-sm p-4">
+
+<h4>Diploma in Computer Engineering</h4>
+
+<p class="text-muted">
+2024 - Present
+</p>
+
+<p>
+Currently pursuing Diploma in Computer Engineering with an interest in Front-End Web Development.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2>Contact Me</h2>
+
+<p class="text-muted">
+Feel free to contact me.
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-lg-6 mb-4">
+
+<input type="text" class="form-control mb-3" placeholder="Your Name">
+
+<input type="email" class="form-control mb-3" placeholder="Your Email">
+
+<textarea class="form-control mb-3" rows="5" placeholder="Your Message"></textarea>
+
+<button class="btn btn-primary">
+Send Message
+</button>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="card p-4 shadow-sm">
+
+<h5>Contact Details</h5>
+
+<p><i class="bi bi-envelope-fill"></i> mohammadmuzammil5111@gmail.com</p>
+
+<p><i class="bi bi-telephone-fill"></i> +91 9561650493</p>
+
+<p><i class="bi bi-geo-alt-fill"></i> Akola, Maharashtra</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer class="bg-dark text-white text-center py-4">
+
+<div class="container">
+
+<p class="mb-2">
+© 2026 Mohammad Muzammil
+</p>
+
+<p class="small">
+Designed using HTML, CSS & Bootstrap
+</p>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
